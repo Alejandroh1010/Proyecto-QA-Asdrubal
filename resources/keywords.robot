@@ -205,3 +205,9 @@ Flujo Completo Reservacion
     Seleccionar Destino
     Validar Informacion Destino
     Continuar Reservacion
+
+#esta es la creacion de un nuevo keyword para la rama 'keywords-nueva'
+
+Prueba de Keyword
+    Abrir Navegador
+    #prueba realizada
